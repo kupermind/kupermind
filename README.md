@@ -2,7 +2,7 @@
 
 Security researcher and co-founder of [PostCryptum Research](https://postcryptum.io), Switzerland. I work on applied cryptography, trusted computing and smart contracts: keys that no single person or machine controls, and limits that still hold when the software around them is compromised.
 
-[postcryptum.io](https://postcryptum.io) · [Google Scholar](https://scholar.google.com/citations?user=Sxl042oAAAAJ) · [LinkedIn](https://www.linkedin.com/in/0xkupermind/) · [X](https://x.com/kupermind)
+[![postcryptum.io](https://img.shields.io/badge/postcryptum.io-111111?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJjMyAzIDQgNi41IDQgMTBzLTEgNy00IDEwTTEyIDJjLTMgMy00IDYuNS00IDEwczEgNyA0IDEwIi8%2BPC9zdmc%2B)](https://postcryptum.io) [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Sxl042oAAAAJ) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjMiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjEyIi8%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuMiIvPjxwYXRoIGQ9Ik0xMCA5aDMuOHYxLjdjLjYtMSAxLjktMiAzLjktMiAzLjYgMCA0LjMgMi40IDQuMyA1LjRWMjFoLTR2LTZjMC0xLjQgMC0zLjItMi0zLjJzLTIuMyAxLjUtMi4zIDMuMVYyMUgxMHoiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/0xkupermind/) [![X](https://img.shields.io/badge/@kupermind-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kupermind)
 
 ## Now
 
@@ -25,7 +25,20 @@ Projects I work on at PostCryptum Research, all on test networks today:
 - Sponsor side of three Code4rena contests; auditor on Code4rena and Immunefi.
 - About 80 recorded internal review rounds across the Olas contracts, each with written findings, a proof of concept and a check of the fix.
 
-## Research
+## Publications and Talks
+
+### Talks
+
+<a href="https://www.youtube.com/watch?v=XL_Nn4oep6M&t=15430s"><img src="https://img.youtube.com/vi/XL_Nn4oep6M/maxresdefault.jpg" width="480" alt="Bringing Visibility to Agents, Trustless Agent Day, Devconnect Buenos Aires"></a>
+
+- *Bringing Visibility to Agents*. Trustless Agent Day, Devconnect, Buenos Aires, 2025 ([recording](https://www.youtube.com/watch?v=XL_Nn4oep6M&t=15430s), from 4:17:10).
+- *Simulating Morphologically Detailed Neuronal Networks at Extreme Scale*. ParCo 2015, Edinburgh.
+- *Parallel Hybrid Mesh Adaptation*. SIAM Conference on Computational Science and Engineering, Reno, 2011.
+- *Reliable, Automated & Adaptive Simulations at Large-Scale* (short course). 19th International Meshing Roundtable, Chattanooga, 2010.
+- *Subdomain Communication to Increase Scalability in Large-Scale Scientific Applications*. ACM International Conference on Supercomputing, Yorktown Heights, 2009.
+- Co-author: *Adaptive Computational Fluid Dynamics: Petascale and Beyond*, SciDAC 2010, Chattanooga; *Petascale Adaptive Computational Fluid Dynamics*, CScADS workshop, Snowbird, 2010.
+
+### Publications
 
 PhD in computer science, Rensselaer Polytechnic Institute (2012). Papers published as **Aleksandr Ovcharenko**; selected:
 
@@ -34,14 +47,6 @@ PhD in computer science, Rensselaer Polytechnic Institute (2012). Papers publish
 - *Neighborhood communication paradigm to increase scalability in large-scale dynamic scientific applications*. Parallel Computing, 2012.
 
 All papers: [Google Scholar](https://scholar.google.com/citations?user=Sxl042oAAAAJ).
-
-## Talks
-
-- *Simulating Morphologically Detailed Neuronal Networks at Extreme Scale*. ParCo 2015, Edinburgh.
-- *Parallel Hybrid Mesh Adaptation*. SIAM Conference on Computational Science and Engineering, Reno, 2011.
-- *Reliable, Automated & Adaptive Simulations at Large-Scale* (short course). 19th International Meshing Roundtable, Chattanooga, 2010.
-- *Subdomain Communication to Increase Scalability in Large-Scale Scientific Applications*. ACM International Conference on Supercomputing, Yorktown Heights, 2009.
-- Co-author: *Adaptive Computational Fluid Dynamics: Petascale and Beyond*, SciDAC 2010, Chattanooga; *Petascale Adaptive Computational Fluid Dynamics*, CScADS workshop, Snowbird, 2010.
 
 ## Contact
 
