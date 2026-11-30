@@ -2,8 +2,6 @@
 
 Security researcher and co-founder of [PostCryptum Research](https://postcryptum.io), Switzerland. I work on applied cryptography, trusted computing and smart contracts: keys that no single person or machine controls, and limits that still hold when the software around them is compromised.
 
-[![postcryptum.io](https://img.shields.io/badge/postcryptum.io-111111?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJjMyAzIDQgNi41IDQgMTBzLTEgNy00IDEwTTEyIDJjLTMgMy00IDYuNS00IDEwczEgNyA0IDEwIi8%2BPC9zdmc%2B)](https://postcryptum.io) [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Sxl042oAAAAJ) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxyZWN0IHg9IjMiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjEyIi8%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuMiIvPjxwYXRoIGQ9Ik0xMCA5aDMuOHYxLjdjLjYtMSAxLjktMiAzLjktMiAzLjYgMCA0LjMgMi40IDQuMyA1LjRWMjFoLTR2LTZjMC0xLjQgMC0zLjItMi0zLjJzLTIuMyAxLjUtMi4zIDMuMVYyMUgxMHoiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/0xkupermind/) [![X](https://img.shields.io/badge/@kupermind-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kupermind)
-
 ## Now
 
 Projects I work on at PostCryptum Research, all on test networks today:
