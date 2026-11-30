@@ -10,7 +10,7 @@ Projects I work on at PostCryptum Research, all on test networks today:
 
 - **[Agent keys](https://github.com/postcryptum-research/agent-keys)**: wallets for AI agents. The key is generated inside the machine's security chip and never leaves it; the chain enforces the owner's limits on every payment, swap and transfer.
 - **[TEE signer](https://github.com/postcryptum-research/tee-signer)**: a self-hosted Bitcoin hot wallet without a hot seed, built first for BTCPay Server. The enclave signs only inside a mandate the owner signed on a separate device.
-- **[Confidant](https://github.com/postcryptum-research/confidant)**: confidential payments on the XRP Ledger. Zero-knowledge proofs keep amounts and counterparties off the public ledger, while an auditor's key can still open them.
+- **[Confidant](https://github.com/postcryptum-research/confidant)**: confidential payments on the XRP Ledger. Zero-knowledge proofs keep senders, receivers and amounts off the public ledger, while a holder can still open their own activity to an auditor with a viewing key.
 - **[TRUST](https://postcryptum.io/trust)**: settlement logic for chains without smart contracts. A threshold of machines, each with a hardware enclave, checks every transaction against the owner's rules before signing, and even a code upgrade needs their consensus.
 
 ## Before
